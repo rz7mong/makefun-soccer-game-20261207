@@ -2,7 +2,7 @@
 // and writes dossier.json via vendor/makefun-game.ts (stdlib only).
 // Run: MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
@@ -15,7 +15,11 @@ const shotsDir = join(root, 'screenshots');
 if (!existsSync(gameDir)) throw new Error('main.ts: game/ is missing');
 if (!existsSync(shotsDir)) throw new Error('main.ts: screenshots/ is missing');
 
-rmSync(out, { recursive: true, force: true });
+// Hapus hanya ISI out, jangan pernah out itu sendiri (/output di grader
+// adalah mount point milik root; menghapusnya = EACCES -> exit 1).
+if (existsSync(out)) {
+  for (const entry of readdirSync(out)) rmSync(join(out, entry), { recursive: true, force: true });
+}
 mkdirSync(join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
 cpSync(gameDir, join(out, 'game'), { recursive: true });
