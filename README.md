@@ -1,8 +1,8 @@
 # Derby Senja — Best Soccer Game
 
-![competition](https://make.fun/bounty/best-soccer-game-20261207-1600/badge/best-soccer-game-20261207-1600.svg)
-![rank](https://make.fun/bounty/best-soccer-game-20261207-1600/badge/best-soccer-game-20261207-1600/rz7mong/makefun-soccer-game-20261207/rank.svg)
-![reward](https://make.fun/bounty/best-soccer-game-20261207-1600/badge/best-soccer-game-20261207-1600/rz7mong/makefun-soccer-game-20261207/reward.svg)
+[![Best Soccer Game](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Rank](https://make.fun/badge/best-soccer-game-20261207-1600/rz7mong/makefun-soccer-game-20261207/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![Reward](https://make.fun/badge/best-soccer-game-20261207-1600/rz7mong/makefun-soccer-game-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 A 2D top-down soccer game for the [Best Soccer Game](https://make.fun/bounty/best-soccer-game-20261207-1600)
 competition on make.fun. **Senja United** (gold) vs **Tanjung Rovers** (blue),
